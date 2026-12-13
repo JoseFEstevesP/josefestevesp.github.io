@@ -14,11 +14,12 @@ Este portfolio es una aplicación web que muestra la información profesional de
 - Sección de información personal y contacto
 - Visualización de proyectos con etiquetas de tecnologías
 - Secciones de tecnologías y herramientas dominadas
+- Soporte para modo oscuro (prefers-color-scheme)
 
 ## 🛠️ Tecnologías Utilizadas
 
 - HTML5
-- CSS
+- CSS (CSS nesting, color-mix, variables CSS)
 - JavaScript (ES6+)
 - Web Components
 - Fetch API
@@ -29,7 +30,10 @@ Este portfolio es una aplicación web que muestra la información profesional de
 .
 ├── README.md                # Documentación del proyecto
 ├── assets                   # Recursos estáticos
-│   └── css                  # Archivos de estilos CSS
+│   ├── css                  # Archivos de estilos CSS
+│   ├── cv                   # Currículum en PDF
+│   ├── icon                 # Iconos y favicon
+│   └── img                  # Imágenes y perfil
 ├── components               # Componentes web personalizados
 │   ├── info                 # Componente de información personal
 │   ├── project              # Componente de proyectos
@@ -59,7 +63,7 @@ Este portfolio es una aplicación web que muestra la información profesional de
    python -m http.server
 
    # Si tienes Node.js instalado
-   npx serve
+   pnpm dlx serve
    ```
 
 3. Para realizar modificaciones:
@@ -78,6 +82,7 @@ Para cambiar la información personal, edita los atributos del componente `info-
 	email="tu-email@ejemplo.com"
 	location="Tu Ubicación"
 	github-url="https://github.com/tu-usuario"
+	linkedIn-url="https://www.linkedin.com/in/tu-usuario"
 	cv-path="./ruta/a/tu/cv.pdf"
 	profile-image="./ruta/a/tu/imagen.jpg"
 ></info-component>
@@ -108,11 +113,23 @@ Para añadir nuevas tecnologías o herramientas, edita los archivos `data/techno
 }
 ```
 
+## 💼 Proyectos Destacados
+
+| Proyecto | Descripción | Stack | Enlace |
+|----------|-------------|-------|--------|
+| financeVZ | App Android de finanzas personales con Rust, Dioxus y SQLite | Rust, Dioxus, SQLite, Android | [GitHub](https://github.com/JoseFEstevesP/financeVZ) |
+| Inventory System | Sistema de inventario, ventas y compras | NestJS, TypeScript, PostgreSQL, React | [GitHub](https://github.com/JoseFEstevesP/inventorySystem) |
+| Workshop Management | Gestión de taller mecánico: citas, órdenes, facturación | React, TypeScript, TanStack Query, Zustand | [GitHub](https://github.com/JoseFEstevesP/workshopManagement) |
+| Farmapatria | Entrega de medicamentos a pacientes | React, TypeScript, NestJS, PostgreSQL | |
+| Balanceador de carga | Gestión de balanceador de carga de servidor | Docker, Nginx, Shell | [GitHub](https://github.com/JoseFEstevesP/web-balancer) |
+| Generador de pack de iconos | Generador de packs de iconos a partir de SVG | JavaScript, NodeJS | [GitHub](https://github.com/JoseFEstevesP/generate-pack-svg-icons) |
+
 ## 👤 Contacto
 
 - **Nombre**: José Esteves
 - **Email**: josefestevesp@gmail.com
 - **GitHub**: [https://github.com/josefestevesp](https://github.com/josefestevesp)
+- **LinkedIn**: [https://www.linkedin.com/in/joseFEstevesP](https://www.linkedin.com/in/joseFEstevesP)
 - **Ubicación**: Caracas, Venezuela
 
 ## 📝 Licencia

@@ -1,16 +1,54 @@
 [
 	{
+		"title": "financeVZ",
+		"description": "App Android de finanzas personales: gastos, ingresos, presupuestos, pagos recurrentes y reportes. Lógica en Rust, interfaz con Dioxus y SQLite local.",
+		"image": "./assets/img/financevz.webp",
+		"tags": ["Rust", "Dioxus", "SQLite", "Android", "GitHub Actions"],
+		"link": "https://josefestevesp.github.io/financeVZ/",
+		"private": false,
+		"gallery": [
+			"./assets/img/financevz.webp",
+			"./assets/img/financevz-reportes.webp",
+			"./assets/img/financevz-pagos.webp",
+			"./assets/img/financevz-config.webp"
+		]
+	},
+	{
+		"title": "Inventory System",
+		"description": "Sistema de gestión de inventario, ventas, compras, caja y reportes. Backend NestJS con PostgreSQL y frontend React 19 con TanStack Query.",
+		"image": "./assets/img/inventorysystem.png",
+		"tags": ["NestJS", "TypeScript", "PostgreSQL", "React", "Redis", "Docker"],
+		"private": true,
+		"gallery": [
+			"./assets/img/inventorysystem.png",
+			"./assets/img/inventory-dashboard.png",
+			"./assets/img/inventory-ventas.png",
+			"./assets/img/inventory-inventario.png",
+			"./assets/img/inventory-reportes.png"
+		]
+	},
+	{
+		"title": "Workshop Management",
+		"description": "SPA de gestión de taller mecánico: citas, recepción de vehículos, órdenes de servicio, facturación, nómina y reportes.",
+		"image": "./assets/img/workshopmanagement.jpeg",
+		"tags": ["React", "TypeScript", "TanStack Query", "Zustand", "Vite"],
+		"private": true,
+		"gallery": [
+			"./assets/img/workshopmanagement.jpeg",
+			"./assets/img/workshop-dashboard.jpeg",
+			"./assets/img/workshop-ordenes.jpeg",
+			"./assets/img/workshop-recepcion.jpeg",
+			"./assets/img/workshop-facturacion.jpeg"
+		]
+	},
+	{
 		"title": "Programas salud - Farmapatria",
 		"description": "Aplicación para gestionar la entrega de medicamentos a pacientes",
 		"image": "./assets/img/fp.png",
-		"tags": [
-			"React",
-			"Typescript",
-			"SCSS",
-			"NestJS",
-			"PostgreSQL",
-			"Docker",
-			"Nginx"
+		"tags": ["React", "Typescript", "SCSS", "NestJS", "PostgreSQL", "Docker", "Nginx"],
+		"private": false,
+		"gallery": [
+			"./assets/img/fp.png"
 		]
 	},
 	{
@@ -18,13 +56,22 @@
 		"description": "Aplicación para gestionar el balanceador de carga de un servidor",
 		"image": "./assets/img/wb.png",
 		"tags": ["Docker", "Nginx", "shell"],
-		"link": "https://github.com/JoseFEstevesP/web-balancer"
+		"link": "https://github.com/JoseFEstevesP/web-balancer",
+		"private": false,
+		"gallery": [
+			"./assets/img/wb.png"
+		]
 	},
 	{
 		"title": "Generador de pack de iconos",
 		"description": "Aplicación para generar pack de iconos a partir de svg",
 		"image": "./assets/img/gp.png",
 		"tags": ["JavaScript", "NodeJS"],
-		"link": "https://github.com/JoseFEstevesP/generate-pack-svg-icons"
+		"link": "https://github.com/JoseFEstevesP/generate-pack-svg-icons",
+		"private": false,
+		"gallery": [
+			"./assets/img/gp.png",
+			"./assets/img/gp-ui.png"
+		]
 	}
 ]
