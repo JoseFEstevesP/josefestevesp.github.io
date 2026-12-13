@@ -859,3 +859,16 @@ a:hover {
 		height: calc(90dvh - 4rem);
 	}
 }
+
+/* ── Experience & About containers ─────────────────────────── */
+
+.contentExperience,
+.contentAbout {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--space-4);
+	padding: var(--space-12) 0;
+}
+

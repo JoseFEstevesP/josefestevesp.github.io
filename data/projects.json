@@ -42,14 +42,12 @@
 		]
 	},
 	{
-		"title": "Programas salud - Farmapatria",
-		"description": "Aplicación para gestionar la entrega de medicamentos a pacientes",
+		"title": "Plataforma Web Farmapatria",
+		"description": "Sistema web desarrollado con React + NestJS + PostgreSQL. Arquitectura modular, autenticación JWT, panel administrativo y flujos de aprobación. Entorno DevOps con Docker, Nginx y SSL.",
 		"image": "./assets/img/fp.png",
-		"tags": ["React", "Typescript", "SCSS", "NestJS", "PostgreSQL", "Docker", "Nginx"],
-		"private": false,
-		"gallery": [
-			"./assets/img/fp.png"
-		]
+		"tags": ["React", "NestJS", "PostgreSQL", "Docker", "Nginx"],
+		"date": "sept 2024 – feb 2025",
+		"private": false
 	},
 	{
 		"title": "Balanceador de carga",
@@ -72,6 +70,45 @@
 		"gallery": [
 			"./assets/img/gp.png",
 			"./assets/img/gp-ui.png"
+		]
+	},
+	{
+		"title": "Sistema de Facturación IVSS",
+		"description": "Sistema completo de facturación para el IVSS con Laravel para la API backend y React para el frontend. Incluye generación de facturas, gestión de clientes, reportes automatizados y autenticación de usuarios. Base de datos en Oracle.",
+		"image": "./assets/img/facturacionIVSS/dashboard-lista.jpeg",
+		"tags": ["Laravel", "React", "Oracle", "PHP"],
+		"date": "sept 2025 – Presente",
+		"private": true,
+		"gallery": [
+			"./assets/img/facturacionIVSS/dashboard-lista.jpeg",
+			"./assets/img/facturacionIVSS/login.jpeg",
+			"./assets/img/facturacionIVSS/facturacion-lista.jpeg",
+			"./assets/img/facturacionIVSS/facturacion-estatus-lista.jpeg",
+			"./assets/img/facturacionIVSS/historial-facturacion-lista.jpeg",
+			"./assets/img/facturacionIVSS/historial-facturacion-detalle.jpeg",
+			"./assets/img/facturacionIVSS/consulta-facturacion-lista.jpeg",
+			"./assets/img/facturacionIVSS/consulta-asegurado-lista.jpeg",
+			"./assets/img/facturacionIVSS/consulta-post-lista.jpeg",
+			"./assets/img/facturacionIVSS/post-facturacion-lista.jpeg",
+			"./assets/img/facturacionIVSS/post-estatus-lista.jpeg",
+			"./assets/img/facturacionIVSS/post-reversa-lista.jpeg",
+			"./assets/img/facturacionIVSS/reversa-lista.jpeg",
+			"./assets/img/facturacionIVSS/publicacion-lista.jpeg",
+			"./assets/img/facturacionIVSS/publicacion-estatus-lista.jpeg",
+			"./assets/img/facturacionIVSS/publicacion-reversa-lista.jpeg",
+			"./assets/img/facturacionIVSS/reportes-lista.jpeg",
+			"./assets/img/facturacionIVSS/multas-lista.jpeg",
+			"./assets/img/facturacionIVSS/contingencia-lista.jpeg",
+			"./assets/img/facturacionIVSS/empleador-lista.jpeg",
+			"./assets/img/facturacionIVSS/perfil-lista.jpeg",
+			"./assets/img/facturacionIVSS/perfil-seguridad.jpeg",
+			"./assets/img/facturacionIVSS/roles-lista.jpeg",
+			"./assets/img/facturacionIVSS/roles-form-permisos.jpeg",
+			"./assets/img/facturacionIVSS/roles-form-vacio.jpeg",
+			"./assets/img/facturacionIVSS/usuarios-lista.jpeg",
+			"./assets/img/facturacionIVSS/usuarios-form-vacio.jpeg",
+			"./assets/img/facturacionIVSS/usuarios-form-select-rol.jpeg",
+			"./assets/img/facturacionIVSS/sesiones-lista.jpeg"
 		]
 	}
 ]

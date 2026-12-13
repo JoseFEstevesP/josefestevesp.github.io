@@ -8,6 +8,7 @@ class InfoComponent extends HTMLElement {
 		this.linkedInUrl =
 			this.getAttribute('linkedIn-url') ||
 			'http://www.linkedin.com/in/joseFEstevesP';
+		this.phone = this.getAttribute('phone') || '';
 		this.cvPath =
 			this.getAttribute('cv-path') || './assets/cv/JoseEsteves-Curriculum.pdf';
 		this.profileImage =
@@ -17,6 +18,7 @@ class InfoComponent extends HTMLElement {
 	static get observedAttributes() {
 		return [
 			'email',
+			'phone',
 			'location',
 			'github-url',
 			'linkedIn-url',
@@ -30,6 +32,9 @@ class InfoComponent extends HTMLElement {
 			switch (name) {
 				case 'email':
 					this.email = newValue;
+					break;
+				case 'phone':
+					this.phone = newValue;
 					break;
 				case 'location':
 					this.location = newValue;
@@ -71,6 +76,19 @@ class InfoComponent extends HTMLElement {
           </span>
           ${this.email}
         </span>
+        ${this.phone
+          ? `
+        <span class="info__user">
+          <span class="info__icon">
+            <svg role="img" class="icon info__icon">
+              <use href="./assets/icon/p-jose-min.svg#phone"></use>
+            </svg>
+          </span>
+          ${this.phone}
+        </span>
+        `
+          : ''
+        }
         <span class="info__user">
           <span class="info__icon">
             <svg role="img" class="icon info__icon">

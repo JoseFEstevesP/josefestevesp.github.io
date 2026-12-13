@@ -49,6 +49,8 @@
 			rel="stylesheet"
 			href="./components/technologyTools/technologyTools.css"
 		/>
+		<link rel="stylesheet" href="./components/experience/experience.css" />
+		<link rel="stylesheet" href="./components/about/about.css" />
 		<script type="module" src="./main.js"></script>
 	</head>
 	<body>
@@ -56,6 +58,7 @@
 			<div class="contentInfoWelcome">
 				<info-component
 					email="joseesteves199930@gmail.com"
+					phone="04143017721"
 					location="Caracas, Venezuela"
 					github-url="https://github.com/josefestevesp"
 					linkedIn-url="https://www.linkedin.com/in/joseFEstevesP"
@@ -65,12 +68,18 @@
 				<welcome-banner
 					name="José Esteves"
 					roleDev="Desarrollador Full Stack"
-					description="Programador web con experiencia en desarrollo Frontend y Backend"
+					description="Desarrollador Full Stack especializado en JavaScript, con experiencia en Laravel, Python y Oracle Database. Apasionado por crear soluciones web escalables y mantenibles."
 					specialty="JavaScript"
 				></welcome-banner>
 			</div>
 		</header>
 		<main class="main">
+			<div class="contentProject">
+				<project-component
+					section-title="Mis Proyectos"
+					id="projects"
+				></project-component>
+			</div>
 			<div class="contentTechnologyTools">
 				<technology-tools
 					titleName="Herramientas"
@@ -81,11 +90,11 @@
 					id="technologies"
 				></technology-tools>
 			</div>
-			<div class="contentProject">
-				<project-component
-					section-title="Mis Proyectos"
-					id="projects"
-				></project-component>
+			<div class="contentExperience">
+				<experience-component id="experiencia"></experience-component>
+			</div>
+			<div class="contentAbout">
+				<about-component id="sobre-mi"></about-component>
 			</div>
 		</main>
 	</body>

@@ -1,0 +1,93 @@
+/* ── About ─────────────────────────────────────────────────── */
+
+.about {
+	width: 100%;
+	max-width: var(--container-max);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--space-6);
+	text-align: center;
+}
+
+.about__title {
+	font-size: clamp(1.5rem, 4vw, 2rem);
+	font-weight: 700;
+	margin-bottom: var(--space-4);
+}
+
+.about__description {
+	font-size: 1rem;
+	color: var(--color-text-secondary);
+	max-width: 48rem;
+	line-height: 1.75;
+	margin: 0 auto var(--space-8);
+}
+
+.about__education {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--space-4);
+	text-align: left;
+}
+
+.about__education-title {
+	font-size: clamp(1.25rem, 3vw, 1.5rem);
+	font-weight: 600;
+	margin-bottom: var(--space-4);
+}
+
+.about__education-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	width: 100%;
+	max-width: 34rem;
+}
+
+.about__education-item {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+	padding: var(--space-4);
+	border: 1px solid var(--color-border);
+	border-radius: var(--color-radius);
+	background: var(--color-surface);
+}
+
+.about__education-degree {
+	font-weight: 600;
+	color: var(--color-text-primary);
+}
+
+.about__education-institution {
+	font-size: 0.9375rem;
+	color: var(--color-text-secondary);
+}
+
+.about__education-date {
+	font-size: 0.875rem;
+	color: var(--color-text-muted);
+}
+
+@media (min-width: 768px) {
+	.about {
+		text-align: left;
+		align-items: flex-start;
+	}
+
+	.about__description {
+		text-align: left;
+		margin: 0 0 var(--space-8);
+	}
+
+	.about__education {
+		align-items: flex-start;
+		text-align: left;
+	}
+}

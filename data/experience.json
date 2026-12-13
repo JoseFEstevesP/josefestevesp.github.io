@@ -1,0 +1,18 @@
+[
+	{
+		"title": "Desarrollador Full Stack",
+		"company": "Dirección General de Informática del IVSS",
+		"location": "Av. Francisco de Miranda, Edificio Centro Seguros La Paz, Caracas",
+		"date": "sept 2025 – Presente",
+		"current": true,
+		"description": "Desarrollo y mantenimiento de sistemas web para el IVSS, incluyendo el Sistema de Facturación con Laravel, React y Oracle."
+	},
+	{
+		"title": "Desarrollador Full Stack",
+		"company": "Farmapatria - Ministerio de la Salud",
+		"location": "Av. Oeste 3, entre las esquinas de Altagracia a Salas, Caracas",
+		"date": "feb 2024 – abr 2025",
+		"current": false,
+		"description": "Desarrollo y mantenimiento de un sistema web completo utilizando React + NestJS + PostgreSQL. Responsable de la implementación de prácticas DevOps, incluyendo contenedorización con Docker, configuración de balanceador de carga con Nginx, gestión de certificados SSL autofirmados y automatización de backups de base de datos."
+	}
+]

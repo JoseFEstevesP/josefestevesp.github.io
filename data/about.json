@@ -1,0 +1,9 @@
+{
+	"title": "Sobre mí",
+	"description": "Desarrollador Full Stack especializado en JavaScript y con experiencia media en Laravel, Python y Oracle Database. Apasionado por crear soluciones web escalables y mantenibles, desde interfaces en React hasta APIs con NestJS y PostgreSQL. Busco integrarme en equipos donde pueda aportar valor y seguir creciendo técnicamente.",
+	"education": [
+		{ "degree": "Ingeniería en Informática", "institution": "UNEXCA - Universidad Nacional Experimental de la Gran Caracas", "date": "2023 - 2025" },
+		{ "degree": "TSU en Informática", "institution": "UNEXCA - Universidad Nacional Experimental de la Gran Caracas", "date": "2018 - 2023" },
+		{ "degree": "Bachiller en Ciencias", "institution": "U.E.N.B Gabriela Mistral", "date": "2007 - 2017" }
+	]
+}
