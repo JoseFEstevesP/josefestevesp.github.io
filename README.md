@@ -127,7 +127,7 @@ Para añadir nuevas tecnologías o herramientas, edita los archivos `data/techno
 ## 👤 Contacto
 
 - **Nombre**: José Esteves
-- **Email**: josefestevesp@gmail.com
+- **Email**: joseesteves199930@gmail.com
 - **GitHub**: [https://github.com/josefestevesp](https://github.com/josefestevesp)
 - **LinkedIn**: [https://www.linkedin.com/in/joseFEstevesP](https://www.linkedin.com/in/joseFEstevesP)
 - **Ubicación**: Caracas, Venezuela
